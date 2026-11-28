@@ -1,0 +1,517 @@
+<!doctype html>
+
+<html lang="cs">
+  <head>
+    <meta charset="utf-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <meta
+      name="description"
+      content="Logopedie v Pardubicích - individuální péče o děti i dospělé, hravě a s respektem."
+    />
+
+    <meta name="theme-color" content="#35bde3" />
+
+    <title>O nás - Centrum klinické logopedie & ergoterapie Pardubice</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+
+    <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+    <style>
+      .therapist-profile .therapist-photo {
+        display: grid;
+        place-items: center;
+        aspect-ratio: 4 / 5;
+        background: #e4f2f5;
+        color: #8bb4c2;
+        font-size: 3rem;
+        overflow: hidden;
+      }
+      .therapist-profile .therapist-photo > i,
+      .therapist-profile .therapist-photo > img {
+        grid-area: 1 / 1;
+      }
+      .therapist-profile .therapist-photo > img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 25%;
+      }
+      .therapist-profile .therapist-photo > img[hidden] {
+        display: none;
+      }
+      @media (max-width: 800px) {
+        .therapist-profile .therapist-photo {
+          position: relative;
+          top: auto;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a
+          class="brand"
+          href="index.html"
+          aria-label="Centrum klinické logopedie a ergoterapie"
+        >
+          <img src="images/logo.svg" alt="Logo" class="brand-logo" />
+          <span class="brand-name"
+            >CENTRUM KLINICKÉ LOGOPEDIE A ERGOTERAPIE<small
+              >PARDUBICE</small
+            ></span
+          >
+        </a>
+        <button
+          class="menu-toggle"
+          aria-label="Otevřít navigaci"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="main-nav" id="main-nav" aria-label="Hlavní navigace">
+          <a href="index.html">Úvod</a>
+          <a aria-current="page" class="active" href="o-nas.html">O nás</a>
+          <a href="logopedie-ergoterapie.html">S čím pomáháme</a>
+          <a href="cenik.html">Ceník</a>
+          <a href="kontakt.html">Kontakt</a>
+          <a href="objednani.html" class="nav-booking"> Objednat se </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="therapists-hero">
+        <div class="container therapists-hero-inner">
+          <span class="eyebrow">NÁŠ TÝM</span>
+
+          <h1>
+            Poznejte naše<br />
+
+            <span>terapeutky.</span>
+          </h1>
+
+          <p>
+            Za každou terapií stojí člověk, zkušenosti a chuť pomáhat. Seznamte
+            se s naším týmem a zjistěte, kdo vás bude provázet na cestě k
+            pokrokům.
+          </p>
+        </div>
+      </section>
+      <section class="therapists-section section">
+        <div class="container">
+          <div class="about-heading">
+            <span class="eyebrow">NAŠE TERAPEUTKY</span>
+          </div>
+
+          <article class="therapist-profile" id="terapeutka-1">
+            <div class="therapist-photo">
+              <i class="fa-solid fa-user" aria-hidden="true"></i>
+              <img
+                src="images/terapeutka-1.jpg"
+                alt="Portrét – Mgr. Monika Šandová"
+                loading="lazy"
+                onerror="this.hidden = true"
+              />
+            </div>
+            <div class="therapist-content">
+              <span class="therapist-specialization">LOGOPEDIE</span>
+              <h2>Mgr. Monika Šandová</h2>
+              <p class="therapist-intro">Klinická logopedka</p>
+              <a
+                class="button button-pink therapist-booking"
+                href="https://rezervace.rehatab.cz/monika-sandova"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Objednat se</a
+              >
+              <div class="therapist-info-grid">
+                <div class="therapist-info">
+                  <h3>Vzdělání</h3>
+                  <ul>
+                    <li>
+                      Pedagogická fakulta ZČU, magisterské studium, obor
+                      učitelství pro 2. stupeň ZŠ
+                    </li>
+                    <li>
+                      Pedagogická fakulta MU , magisterské studium speciální
+                      pedagogiky obor logopedie a surdopedie
+                    </li>
+                    <li>
+                      IPVZ – specializační vzdělávání v oboru klinická logopedie
+                      – atestační zkouška v oboru klinická logopedie
+                    </li>
+                  </ul>
+                </div>
+                <div class="therapist-info">
+                  <h3>Praxe</h3>
+                  <ul>
+                    <li>Základní škola a Praktická škola Svítání Pardubice</li>
+                    <li>Centrum logopedie, s.r.o. Pardubice</li>
+                    <li>
+                      Integrační školka a rehabilitační centrum Lentilka
+                      Pardubice
+                    </li>
+                  </ul>
+                </div>
+                <div class="therapist-info">
+                  <h3>Kurzy</h3>
+                  <ul>
+                    <li>Získané dysartrie</li>
+                    <li>Afaziologie – základy klinické afaziologie</li>
+                    <li>Afaziologie – kognitivně-neuropsychologický přístup</li>
+                    <li>Balbuties A</li>
+                    <li>Balbuties B</li>
+                    <li>Vývojová dysfázie</li>
+                    <li>Dyslálie</li>
+                    <li>Klinická neurologie pro klinické logopedy</li>
+                    <li>Vady a poruchy sluchu</li>
+                    <li>Hlas</li>
+                    <li>Testy v klinické logopedii</li>
+                    <li>Primární progresivní afázie</li>
+                    <li>ADHD a mentální retardace</li>
+                  </ul>
+                </div>
+                <div class="therapist-info">
+                  <h3>Certifikované kurzy</h3>
+                  <ul>
+                    <li>Terapie orální pozice v klinické logopedii</li>
+                    <li>Základní kurz bazální stimulace</li>
+                    <li>Nástavbový kurz bazální stimulace</li>
+                  </ul>
+                </div>
+                <div class="therapist-info">
+                  <h3>Konference a sympozia</h3>
+                  <ul>
+                    <li>Diagnostika v klinické logopedii</li>
+                    <li>Rozštěpové vady a syndromy</li>
+                    <li>Sluch</li>
+                    <li>Nové trendy v mezioborové péči o děti s autismem</li>
+                    <li>Porucha autistického spektra</li>
+                  </ul>
+                </div>
+                <div class="therapist-info">
+                  <h3>Členství v odborných asociacích</h3>
+                  <ul>
+                    <li>Asociace klinických logopedů ČR</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="therapist-profile therapist-reverse"
+            id="terapeutka-2"
+          >
+            <div class="therapist-photo">
+              <i class="fa-solid fa-user" aria-hidden="true"></i>
+              <img
+                src="images/terapeutka-2.jpg"
+                alt="Portrét – Mgr. Lenka Trávníčková"
+                loading="lazy"
+                onerror="this.hidden = true"
+              />
+            </div>
+            <div class="therapist-content">
+              <span class="therapist-specialization">LOGOPEDIE</span>
+              <h2>Mgr. Lenka Trávníčková</h2>
+              <p class="therapist-intro">Klinická logopedka</p>
+              <a
+                class="button button-pink therapist-booking"
+                href="https://rezervace.rehatab.cz/lenka-travnickova"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Objednat se</a
+              >
+              <div class="therapist-info-grid">
+                <div class="therapist-info">
+                  <h3>Vzdělání</h3>
+                  <ul>
+                    <li>
+                      Univerzita Palackého v Olomouci, Pedagogická fakulta,
+                      magisterské studium – jednooborová logopedie
+                    </li>
+                    <li>
+                      IPVZ – specializační vzdělávání v oboru klinická logopedie
+                      – atestační zkouška v oboru klinická logopedie
+                    </li>
+                  </ul>
+                </div>
+                <div class="therapist-info">
+                  <h3>Praxe</h3>
+                  <ul>
+                    <li>Ambulance klinické logopedie, Litomyšl</li>
+                    <li>
+                      Integrační školka a rehabilitační centrum Lentilka,
+                      Pardubice
+                    </li>
+                  </ul>
+                </div>
+                <div class="therapist-info">
+                  <h3>Kurzy</h3>
+                  <ul>
+                    <li>Neurologie v klinické logopedii</li>
+                    <li>Afaziologie – základy klinické afaziologie</li>
+                    <li>
+                      Afaziologie – kognitivně – neuropsychologický přístup
+                    </li>
+                    <li>Balbuties A</li>
+                    <li>Balbuties B</li>
+                    <li>Základní symptomatologie a včasný záchyt PAS</li>
+                    <li>Náročné chování osob s PAS</li>
+                    <li>Testy v klinické logopedii</li>
+                    <li>Vady a poruchu sluchu</li>
+                    <li>Hlas</li>
+                    <li>Dítě s vadou sluchu</li>
+                    <li>Strukturální patologie orofaciální oblasti</li>
+                    <li>Vývojová dysfázie</li>
+                    <li>Získané dysartrie</li>
+                    <li>Neurogenní poruchy řeči a hlasu</li>
+                    <li>Vývoj artikulace dítěte v normě i patologii</li>
+                  </ul>
+                </div>
+                <div class="therapist-info">
+                  <h3>Certifikované kurzy</h3>
+                  <ul>
+                    <li>Základní kurz bazální stimulace</li>
+                    <li>HANDLE (I. Stupeň)</li>
+                  </ul>
+                </div>
+                <div class="therapist-info">
+                  <h3>Konference a sympozia</h3>
+                  <ul>
+                    <li>Diagnostika v klinické logopedii</li>
+                    <li>Rozštěpové vady a syndromy</li>
+                    <li>Sluch</li>
+                  </ul>
+                </div>
+                <div class="therapist-info">
+                  <h3>Členství v odborných asociacích</h3>
+                  <ul>
+                    <li>Asociace klinických logopedů ČR</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="therapist-profile" id="terapeutka-3">
+            <div class="therapist-photo">
+              <i class="fa-solid fa-user" aria-hidden="true"></i>
+              <img
+                src="images/terapeutka-3.jpg"
+                alt="Portrét – Bc. Markéta Plecháčová"
+                loading="lazy"
+                onerror="this.hidden = true"
+              />
+            </div>
+            <div class="therapist-content">
+              <span class="therapist-specialization therapist-ergo"
+                >ERGOTERAPIE</span
+              >
+              <h2>Bc. Markéta Plecháčová</h2>
+              <p class="therapist-intro">Ergoterapeutka</p>
+              <a
+                class="button button-pink therapist-booking"
+                href="https://rezervace.rehatab.cz/marketa-plechacova"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Objednat se</a
+              >
+              <div class="therapist-info-grid">
+                <div class="therapist-info">
+                  <h3>Vzdělání</h3>
+                  <ul>
+                    <li>
+                      1. lékařská fakulta UK, bakalářské studium, obor:
+                      ergoterapie
+                    </li>
+                  </ul>
+                </div>
+                <div class="therapist-info">
+                  <h3>Praxe</h3>
+                  <ul>
+                    <li>Armandi Therapy Clinic Hradec Králové</li>
+                    <li>Integrační centrum Lentilka Pardubice</li>
+                    <li>
+                      Dětský denní rehabilitační stacionář v Hradci Králové
+                    </li>
+                    <li>MŠ,ZŠ a SŠ Daneta Hradec Králové</li>
+                  </ul>
+                </div>
+                <div class="therapist-info">
+                  <h3>Kurzy a workshopy</h3>
+                  <ul>
+                    <li>Ayres Sensory Integration (CLASI)</li>
+                    <li>
+                      Bazální stimulace (kurz základní, nástavbový,
+                      prohlubující)
+                    </li>
+                    <li>
+                      Bobath koncept: vyšetření a léčba dospělých s
+                      neurologickým onemocněným
+                    </li>
+                    <li>HANDLE (I.stupeň)</li>
+                    <li>Hra jako terapie (fyziobeskyd)</li>
+                    <li>Kinesiotaping</li>
+                    <li>
+                      Neurovývojová stimulace I. - „Pohybem se učíme“
+                      (M.Volemanová)
+                    </li>
+                    <li>3D funkce ruky</li>
+                    <li>Odborný seminář Terapie ruky</li>
+                    <li>Odborný seminář Poruchy příjmu potravy u dětí</li>
+                    <li>
+                      Snoezelen v teorii a praxi – základní pojetí
+                      interaktivního multismyslového konceptu
+                    </li>
+                    <li>
+                      Snoezelen v praxi – rozšiřující pojetí interaktivního
+                      multismyslového konceptu
+                    </li>
+                    <li>
+                      Školící a výcvikový kurz MABC-2 Test motoriky pro děti
+                    </li>
+                    <li>Zrakový a vestibulární systém (Fotini Zogfrau)</li>
+                    <li>Workshop: Princip třetí ruky v sytému Redcord</li>
+                    <li>
+                      Webinář: Grafomotorika prakticky (Active brain s.r.o.)
+                    </li>
+                  </ul>
+                </div>
+                <div class="therapist-info">
+                  <h3>Členství v odborných asociacích</h3>
+                  <ul>
+                    <li>ČAE (Česká asociace ergoterapeutů)</li>
+                    <li>ASI (Asociace senzorické integrace)</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ZÁVĚREČNÁ SEKCE -->
+
+      <section class="therapists-bottom">
+        <div class="container therapists-bottom-content">
+          <span class="eyebrow">TĚŠÍME SE NA VÁS</span>
+
+          <h2>Rády vás poznáme osobně.</h2>
+
+          <p>
+            Máte otázky nebo zájem o naše služby? Neváhejte nás kontaktovat.
+          </p>
+
+          <a href="kontakt.html" class="button button-dark">
+            Kontaktujte nás
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-about">
+          <a class="brand brand-footer" href="index.html"
+            ><span class="brand-name"
+              >Centrum klinické logopedie a ergoterapie<small
+                >PARDUBICE</small
+              ></span
+            ></a
+          >
+
+          <p><a href="vnitrnirad.html">Vnitřní řád</a></p>
+          <div>
+            <a
+              href="https://www.instagram.com/"
+              target="_blank" rel="noopener noreferrer"
+              aria-label="Instagram"
+            >
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a
+              href="https://www.facebook.com/"
+              target="_blank" rel="noopener noreferrer"
+              aria-label="Facebook"
+            >
+              <i class="fa-brands fa-facebook"></i>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h3>Kde nás najdete</h3>
+          <p>
+            <strong>Centrum klinické logopedie a ergoterapie</strong
+            ><br />Bubeníkova 952<br />530 03 Pardubice
+          </p>
+          <p>
+            <a
+              href="https://maps.app.goo.gl/NBCkxNVb98JQitpB8"
+              target="_blank"
+              rel="noopener"
+              >Zobrazit na mapě ↗</a
+            >
+          </p>
+        </div>
+        <div>
+          <h3>Terapeutky</h3>
+          <p><a href="o-nas.html#terapeutka-1">Mgr. Monika Šandová</a></p>
+          <p><a href="o-nas.html#terapeutka-2">Mgr. Lenka Trávníčková</a></p>
+          <p><a href="o-nas.html#terapeutka-3">Bc. Markéta Plecháčová</a></p>
+          <p class="footer-small">Ordinační hodiny: po předchozí domluvě</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container">
+          © 2026 Centrum klinické logopedie a ergoterapie · Pardubice
+          <span>made by <a href="https://evadob.github.io">evadob.</a></span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const toggle = document.querySelector(".menu-toggle");
+
+      const nav = document.querySelector(".main-nav");
+
+      toggle.addEventListener("click", () => {
+        const isOpen = toggle.getAttribute("aria-expanded") === "true";
+
+        toggle.setAttribute("aria-expanded", String(!isOpen));
+
+        nav.classList.toggle("is-open", !isOpen);
+      });
+
+      nav.querySelectorAll("a").forEach((link) =>
+        link.addEventListener("click", () => {
+          toggle.setAttribute("aria-expanded", "false");
+
+          nav.classList.remove("is-open");
+        }),
+      );
+    </script>
+  </body>
+</html>
